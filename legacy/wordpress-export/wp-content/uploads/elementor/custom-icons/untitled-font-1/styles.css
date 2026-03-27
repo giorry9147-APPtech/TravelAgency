@@ -1,0 +1,109 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: "untitled-font-1";
+  src:url("fonts/untitled-font-1.eot");
+  src:url("fonts/untitled-font-1.eot?#iefix") format("embedded-opentype"),
+    url("fonts/untitled-font-1.woff") format("woff"),
+    url("fonts/untitled-font-1.ttf") format("truetype"),
+    url("fonts/untitled-font-1.svg#untitled-font-1") format("svg");
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+[data-icon]:before {
+  font-family: "untitled-font-1" !important;
+  content: attr(data-icon);
+  font-style: normal !important;
+  font-weight: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  speak: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[class^="icon-"]:before,
+[class*=" icon-"]:before {
+  font-family: "untitled-font-1" !important;
+  font-style: normal !important;
+  font-weight: normal !important;
+  font-variant: normal !important;
+  text-transform: none !important;
+  speak: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-eat-food-fork-knife-streamline:before {
+  content: "\62";
+}
+.icon-eat-food-hotdog-streamline:before {
+  content: "\63";
+}
+.icon-food:before {
+  content: "\64";
+}
+.icon-bed:before {
+  content: "\61";
+}
+.icon-map-marker:before {
+  content: "\65";
+}
+.icon-plane:before {
+  content: "\66";
+}
+.icon-suitcase:before {
+  content: "\67";
+}
+.icon-globe:before {
+  content: "\68";
+}
+.icon-coffee:before {
+  content: "\69";
+}
+.icon-bug:before {
+  content: "\6a";
+}
+.icon-broadcast:before {
+  content: "\6b";
+}
+.icon-circuit-board:before {
+  content: "\6c";
+}
+.icon-radio-tower:before {
+  content: "\6d";
+}
+.icon-airport-plane:before {
+  content: "\6e";
+}
+.icon-bicycle:before {
+  content: "\6f";
+}
+.icon-bus:before {
+  content: "\70";
+}
+.icon-bus-terminal-two:before {
+  content: "\71";
+}
+.icon-bus-two:before {
+  content: "\72";
+}
+.icon-car-side:before {
+  content: "\73";
+}
+.icon-taxi-park-side:before {
+  content: "\74";
+}
+.icon-trolleybus-depot-two:before {
+  content: "\75";
+}
+.icon-ship:before {
+  content: "\76";
+}
+.icon-clock:before {
+  content: "\77";
+}

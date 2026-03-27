@@ -1,0 +1,37 @@
+﻿.elementor-1785 .elementor-element.elementor-element-93fa962:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap, .elementor-1785 .elementor-element.elementor-element-93fa962 > .elementor-widget-wrap > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#A3F8F3;}.elementor-1785 .elementor-element.elementor-element-93fa962 > .elementor-element-populated{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1785 .elementor-element.elementor-element-93fa962 > .elementor-element-populated > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1785 .elementor-element.elementor-element-9706e95{text-align:center;}.elementor-1785 .elementor-element.elementor-element-9706e95 .elementor-heading-title{font-family:"Roboto", Sans-serif;font-size:20px;font-weight:600;}.elementor-1785 .elementor-element.elementor-element-9f6e821{text-align:center;color:#000000;font-family:"Gabriola PPR", Sans-serif;font-size:23px;font-weight:bold;}.elementor-1785 .elementor-element.elementor-element-9f6e821 > .elementor-widget-container{margin:-17px 0px 0px 0px;}.elementor-1785 .elementor-element.elementor-element-6a3a8c9 .jet-button__container{justify-content:center;}.elementor-1785 .elementor-element.elementor-element-6a3a8c9 .jet-button__state-normal .jet-button__label{text-align:left;}.elementor-1785 .elementor-element.elementor-element-6a3a8c9 .jet-button__state-hover .jet-button__label{text-align:left;}#jet-popup-1785 .jet-popup__container{width:800px;}#jet-popup-1785 .jet-popup__inner{justify-content:center;align-items:center;}#jet-popup-1785 .jet-popup__container-inner{justify-content:flex-start;}#jet-popup-1785 .jet-popup__overlay{background-color:#152B5AE8;}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 600;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 800;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.woff') format('woff'),
+		url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */

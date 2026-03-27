@@ -1,0 +1,37 @@
+﻿.elementor-kit-13{--e-global-color-primary:#152B5A;--e-global-color-secondary:#FF7206;--e-global-color-text:#58595A;--e-global-color-accent:#FF7206;--e-global-color-22bf7cf:#F8FAFF;--e-global-color-8c2a0d2:#5D493F;--e-global-color-c8b31ec:#6AC728;--e-global-color-dbe9ce4:#0DCDC2;--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;font-family:"Gabriola PPR", Sans-serif;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){margin-bottom:20px;}.elementor-element{--widgets-spacing:20px;}{}h1.entry-title{display:var(--page-title-display);}.elementor-kit-13 e-page-transition{background-color:#FFBC7D;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 600;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Gabriola PPR';
+	font-style: normal;
+	font-weight: 800;
+	font-display: auto;
+	src: url('/wp-content/uploads/2023/07/gabriola-Font-Download.woff') format('woff'),
+		url('/wp-content/uploads/2023/07/gabriola-Font-Download.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */

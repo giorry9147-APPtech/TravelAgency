@@ -1,0 +1,36 @@
+﻿======================================================
+MIGRATIE RAPPORT - packedandreadytravel.com
+Gegenereerd: 2026-03-26 20:34:35
+======================================================
+
+HTML pagina's gemirrord: 83
+Mislukte pagina-downloads: 2
+Assets gedownload: 0
+Mislukte asset-downloads: 1
+Hersteld via fallback: 17
+Afbeeldingen: 108
+CSS bestanden: 60
+JS bestanden: 55
+Fonts: 39
+Herschreven bestanden: 51
+Verificatie base-fouten: 0
+Verificatie script-fouten: 0
+Verificatie style-fouten: 0
+Verificatie html-sluitfouten: 0
+Verificatie absolute domein-URLs: 0
+
+Resterende externe afhankelijkheden (scan):
+- Google Fonts CSS
+- Google Fonts Static
+
+Lokaal openen:
+- VS Code Live Server op index.html
+- Of: cd "C:\Users\31621\Desktop\TravelAgency"
+- python -m http.server 8080
+- Open: http://localhost:8080/
+
+Log: C:\Users\31621\Desktop\TravelAgency\_migration-log.txt
+Report: C:\Users\31621\Desktop\TravelAgency\_FINAL-REPORT.txt
+Pagina URL lijst: C:\Users\31621\Desktop\TravelAgency\_page-urls.txt
+HTML manifest: C:\Users\31621\Desktop\TravelAgency\_created-html-files.txt
+Mislukte downloads: C:\Users\31621\Desktop\TravelAgency\_failed-downloads.txt
