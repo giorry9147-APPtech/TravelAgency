@@ -7,7 +7,7 @@ export default function TourCalendarPage() {
     <PageShell headerVariant="solid">
       <Section
         variant="image"
-        backgroundImage="/images/hero.jpg"
+        backgroundImage="/images/hero.png"
         style={{
           paddingTop: "calc(var(--header-height) + var(--space-lg))",
         }}

@@ -18,7 +18,7 @@ export default function FAQPage() {
       {/* Hero */}
       <Section
         variant="image"
-        backgroundImage="/images/hero.jpg"
+        backgroundImage="/images/hero.png"
         style={{ paddingTop: "calc(var(--header-height) + var(--space-xl))" }}
       >
         <Container size="md">

@@ -28,7 +28,7 @@ export function ToursPageHero({
     <Section
       variant="image"
       id="tours-hero"
-      backgroundImage="/images/hero.jpg"
+      backgroundImage="/images/hero.png"
       style={{
         paddingTop: "calc(var(--header-height) + var(--space-lg))",
         paddingBottom: "var(--space-xl)",

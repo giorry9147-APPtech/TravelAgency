@@ -81,7 +81,7 @@ export default function DealsPage() {
     <PageShell headerVariant="solid">
       <Section
         variant="image"
-        backgroundImage="/images/hero.jpg"
+        backgroundImage="/images/hero.png"
         style={{
           paddingTop: "calc(var(--header-height) + var(--space-xl))",
           paddingBottom: "var(--space-xl)",

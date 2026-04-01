@@ -14,7 +14,7 @@ export function BookingPageIntro({
   return (
     <Section
       variant="image"
-      backgroundImage="/images/hero.jpg"
+      backgroundImage="/images/hero.png"
       id="booking-intro"
       style={{
         paddingTop: "calc(var(--header-height) + var(--space-lg))",

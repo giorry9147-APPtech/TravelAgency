@@ -45,7 +45,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     <PageShell headerVariant="solid">
       <Section
         variant="image"
-        backgroundImage="/images/hero.jpg"
+        backgroundImage="/images/hero.png"
         style={{
           paddingTop: "calc(var(--header-height) + var(--space-xl))",
           color: "var(--color-text-inverse)",

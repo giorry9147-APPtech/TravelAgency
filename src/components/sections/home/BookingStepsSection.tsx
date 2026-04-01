@@ -28,7 +28,7 @@ export function BookingStepsSection() {
   return (
     <Section
       variant="image"
-      backgroundImage="/images/hero.jpg"
+      backgroundImage="/images/hero.png"
       id="how-it-works"
     >
       <SectionHeading

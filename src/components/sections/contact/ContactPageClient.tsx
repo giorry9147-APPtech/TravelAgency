@@ -116,7 +116,7 @@ export function ContactPageClient() {
       {/* Hero */}
       <Section
         variant="image"
-        backgroundImage="/images/hero.jpg"
+        backgroundImage="/images/hero.png"
         style={{ paddingTop: "calc(var(--header-height) + var(--space-xl))", paddingBottom: "var(--space-2xl)" }}
       >
         <Container size="md">
