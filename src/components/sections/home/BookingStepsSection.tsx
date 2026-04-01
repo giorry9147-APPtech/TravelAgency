@@ -30,6 +30,10 @@ export function BookingStepsSection() {
       variant="image"
       backgroundImage="/images/hero.png"
       id="how-it-works"
+      style={{
+        backgroundImage:
+          "linear-gradient(rgba(0,0,0,0.68), rgba(0,0,0,0.68)), url(/images/hero.png)",
+      }}
     >
       <SectionHeading
         eyebrow="Simple, stress-free booking"
@@ -54,6 +58,7 @@ export function BookingStepsSection() {
             number={step.number}
             title={step.title}
             description={step.description}
+            inverse
             isLast={i === STEPS.length - 1}
           />
         ))}

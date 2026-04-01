@@ -6,9 +6,17 @@ type StepCardProps = {
   description: string;
   icon?: React.ReactNode;
   isLast?: boolean;
+  inverse?: boolean;
 };
 
-export function StepCard({ number, title, description, icon, isLast = false }: StepCardProps) {
+export function StepCard({
+  number,
+  title,
+  description,
+  icon,
+  isLast = false,
+  inverse = false,
+}: StepCardProps) {
   return (
     <div
       style={{
@@ -31,7 +39,7 @@ export function StepCard({ number, title, description, icon, isLast = false }: S
             left: "calc(50% + 26px)",
             right: "calc(-50% + 26px)",
             height: "2px",
-            backgroundColor: "var(--color-border)",
+            backgroundColor: inverse ? "rgba(255,255,255,0.78)" : "var(--color-border)",
             zIndex: 0,
           }}
         />
@@ -66,9 +74,10 @@ export function StepCard({ number, title, description, icon, isLast = false }: S
           fontFamily: "var(--font-serif)",
           fontSize: "1.0625rem",
           fontWeight: 600,
-          color: "var(--color-text-primary)",
+          color: inverse ? "rgba(255,255,255,0.98)" : "var(--color-text-primary)",
           marginBottom: "0.5rem",
           lineHeight: 1.3,
+          textShadow: inverse ? "0 1px 8px rgba(0,0,0,0.35)" : "none",
         }}
       >
         {title}
@@ -78,8 +87,9 @@ export function StepCard({ number, title, description, icon, isLast = false }: S
         style={{
           fontSize: "0.9rem",
           lineHeight: 1.75,
-          color: "var(--color-text-secondary)",
+          color: inverse ? "rgba(255,255,255,0.9)" : "var(--color-text-secondary)",
           maxWidth: "240px",
+          textShadow: inverse ? "0 1px 8px rgba(0,0,0,0.3)" : "none",
         }}
       >
         {description}
