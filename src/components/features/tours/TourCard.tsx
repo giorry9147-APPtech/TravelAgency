@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import type { Tour } from "../../../types/tour";
 
 type TourCardProps = {
@@ -37,14 +38,16 @@ export function TourCard({ tour, compact = false }: TourCardProps) {
         style={{
           position: "relative",
           height: compact ? "170px" : "210px",
-          backgroundImage: `url(${tour.image})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
           flexShrink: 0,
         }}
-        role="img"
-        aria-label={tour.title}
       >
+        <Image
+          src={tour.image}
+          alt={tour.title}
+          fill
+          sizes={compact ? "(max-width: 900px) 50vw, 33vw" : "(max-width: 900px) 50vw, 33vw"}
+          style={{ objectFit: "cover" }}
+        />
         {/* Duration badge */}
         <span
           style={{

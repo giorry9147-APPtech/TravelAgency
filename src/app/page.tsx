@@ -11,8 +11,8 @@ export default function HomePage() {
   return (
     <PageShell headerVariant="transparent">
       <HomeHeroSection />
-      <WhyChooseUsSection />
       <UpcomingToursSection />
+      <WhyChooseUsSection />
       <BookingStepsSection />
       <TestimonialsSection />
       <FAQPreviewSection />

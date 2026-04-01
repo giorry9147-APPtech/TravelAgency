@@ -2,6 +2,7 @@
 
 import React, { useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import type { NavLink } from "../../types/layout";
 
 type MobileNavProps = {
@@ -12,6 +13,7 @@ type MobileNavProps = {
 };
 
 export function MobileNav({ id, links, isOpen, onClose }: MobileNavProps) {
+  const pathname = usePathname();
   // Prevent background scroll while drawer is open
   useEffect(() => {
     document.body.style.overflow = isOpen ? "hidden" : "";
@@ -118,27 +120,31 @@ export function MobileNav({ id, links, isOpen, onClose }: MobileNavProps) {
             listStyle: "none",
           }}
         >
-          {links.map((link) => (
-            <li key={link.href}>
-              <Link
-                href={link.href}
-                onClick={onClose}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  padding: "0.875rem 1.5rem",
-                  fontSize: "1rem",
-                  fontWeight: 500,
-                  color: "var(--color-text-primary)",
-                  borderBottom: "1px solid var(--color-border)",
-                  transition:
-                    "color var(--transition-base), background var(--transition-base)",
-                }}
-              >
-                {link.label}
-              </Link>
-            </li>
-          ))}
+          {links.map((link) => {
+            const isActive = pathname === link.href || (link.href !== "/" && pathname.startsWith(link.href));
+            return (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  onClick={onClose}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    padding: "0.875rem 1.5rem",
+                    fontSize: "1rem",
+                    fontWeight: isActive ? 700 : 500,
+                    color: isActive ? "var(--color-brand-orange)" : "var(--color-text-primary)",
+                    borderBottom: "1px solid var(--color-border)",
+                    borderLeft: isActive ? "3px solid var(--color-brand-orange)" : "3px solid transparent",
+                    background: isActive ? "var(--color-brand-orange-light)" : "transparent",
+                    transition: "color var(--transition-base), background var(--transition-base)",
+                  }}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
 
         {/* Bottom CTAs */}

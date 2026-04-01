@@ -7,7 +7,7 @@ export const aboutPageData: AboutPageData = {
     subtitle:
       "We create Suriname journeys that feel adventurous, personal, and effortless from first message to final drop-off.",
     image: {
-      src: "/images/uploads/bigi-pan.png",
+      src: "/images/hero.jpg",
       alt: "Travellers exploring Suriname nature with a local guide",
     },
     trustPoints: [

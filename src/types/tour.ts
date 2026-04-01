@@ -11,4 +11,5 @@ export type Tour = {
   badge?: TourBadge;
   category?: "nature" | "cultural" | "adventure" | "shopping" | "multi-day";
   groupSize?: string;
+  departureDate?: Date | string; // Future departure date for upcoming tours
 };

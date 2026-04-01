@@ -2,9 +2,7 @@ import { PageShell } from "../../components/layout/PageShell";
 import { Section } from "../../components/layout/Section";
 import { tours, popularTours } from "../../data/tours";
 import { ToursPageHero } from "../../components/sections/tours/ToursPageHero";
-import { ToursFilterBar } from "../../components/sections/tours/ToursFilterBar";
-import { FeaturedToursStrip } from "../../components/sections/tours/FeaturedToursStrip";
-import { ToursGrid } from "../../components/features/tours/ToursGrid";
+import { ToursExplorer } from "../../components/sections/tours/ToursExplorer";
 import { ToursCTASection } from "../../components/sections/tours/ToursCTASection";
 
 export default function AllToursPage() {
@@ -17,9 +15,7 @@ export default function AllToursPage() {
       />
 
       <Section variant="default" id="all-tours-overview" style={{ paddingTop: "var(--space-xl)" }}>
-        <ToursFilterBar resultCount={tours.length} />
-        <FeaturedToursStrip tours={popularTours.slice(0, 3)} />
-        <ToursGrid tours={tours} />
+        <ToursExplorer tours={tours} popularTours={popularTours} />
       </Section>
 
       <ToursCTASection

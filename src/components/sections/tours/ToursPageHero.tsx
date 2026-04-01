@@ -26,8 +26,9 @@ export function ToursPageHero({
 }: ToursPageHeroProps) {
   return (
     <Section
-      variant="muted"
+      variant="image"
       id="tours-hero"
+      backgroundImage="/images/hero.jpg"
       style={{
         paddingTop: "calc(var(--header-height) + var(--space-lg))",
         paddingBottom: "var(--space-xl)",
@@ -42,7 +43,7 @@ export function ToursPageHero({
             alignItems: "center",
             gap: "0.5rem",
             flexWrap: "wrap",
-            color: "var(--color-text-muted)",
+            color: "rgba(255,255,255,0.8)",
             fontSize: "0.8125rem",
           }}
         >
@@ -51,11 +52,11 @@ export function ToursPageHero({
             return (
               <li key={`${item.label}-${idx}`} style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
                 {item.href && !isLast ? (
-                  <Link href={item.href} style={{ color: "var(--color-text-secondary)" }}>
+                  <Link href={item.href} style={{ color: "rgba(255,255,255,0.85)" }}>
                     {item.label}
                   </Link>
                 ) : (
-                  <span style={{ color: isLast ? "var(--color-text-primary)" : "var(--color-text-secondary)" }}>
+                  <span style={{ color: isLast ? "#ffffff" : "rgba(255,255,255,0.85)" }}>
                     {item.label}
                   </span>
                 )}
@@ -71,6 +72,7 @@ export function ToursPageHero({
         title={title}
         description={intro}
         titleAs="h1"
+        inverse
         style={{ marginBottom: 0, maxWidth: "720px" }}
       />
     </Section>

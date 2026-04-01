@@ -19,7 +19,7 @@ export function HomeHeroSection() {
         display: "flex",
         alignItems: "center",
         backgroundImage:
-          "linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.15) 50%, rgba(0,0,0,0.6) 100%), url(/images/hero.png)",
+          "linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0.15) 50%, rgba(0,0,0,0.6) 100%), url(/images/hero.jpg)",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",

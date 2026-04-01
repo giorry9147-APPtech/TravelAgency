@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { MobileNav } from "./MobileNav";
 import type { NavLink, SiteHeaderVariant } from "../../types/layout";
 
@@ -29,6 +30,7 @@ export function SiteHeader({
 }: SiteHeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
 
   // Scroll listener only active for transparent headers
   useEffect(() => {
@@ -123,23 +125,30 @@ export function SiteHeader({
               marginLeft: "var(--space-sm)",
             }}
           >
-            {NAV_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                style={{
-                  fontSize: "0.9rem",
-                  fontWeight: 500,
-                  color: isTransparent
-                    ? "rgba(255,255,255,0.92)"
-                    : "var(--color-text-primary)",
-                  transition: "color var(--transition-base)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                {link.label}
-              </Link>
-            ))}
+            {NAV_LINKS.map((link) => {
+              const isActive = pathname === link.href || (link.href !== "/" && pathname.startsWith(link.href));
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  style={{
+                    fontSize: "0.9rem",
+                    fontWeight: isActive ? 700 : 500,
+                    color: isTransparent
+                      ? "rgba(255,255,255,0.92)"
+                      : isActive
+                      ? "var(--color-brand-orange)"
+                      : "var(--color-text-primary)",
+                    transition: "color var(--transition-base)",
+                    whiteSpace: "nowrap",
+                    borderBottom: isActive && !isTransparent ? "2px solid var(--color-brand-orange)" : "2px solid transparent",
+                    paddingBottom: "2px",
+                  }}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </nav>
 
           {/* Desktop CTAs */}

@@ -13,7 +13,8 @@ export function BookingPageIntro({
 }: BookingPageIntroProps) {
   return (
     <Section
-      variant="muted"
+      variant="image"
+      backgroundImage="/images/hero.jpg"
       id="booking-intro"
       style={{
         paddingTop: "calc(var(--header-height) + var(--space-lg))",
@@ -25,6 +26,7 @@ export function BookingPageIntro({
         title={title}
         description={intro}
         titleAs="h1"
+        inverse
         style={{ marginBottom: 0, maxWidth: "640px" }}
       />
 
@@ -48,7 +50,7 @@ export function BookingPageIntro({
             style={{
               fontSize: "0.8125rem",
               fontWeight: 500,
-              color: "var(--color-text-secondary)",
+              color: "rgba(255,255,255,0.9)",
               display: "flex",
               alignItems: "center",
               gap: "0.3rem",

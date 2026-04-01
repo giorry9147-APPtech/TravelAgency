@@ -16,13 +16,18 @@ export default function FAQPage() {
   return (
     <PageShell headerVariant="solid">
       {/* Hero */}
-      <Section variant="muted" style={{ paddingTop: "calc(var(--header-height) + var(--space-xl))" }}>
+      <Section
+        variant="image"
+        backgroundImage="/images/hero.jpg"
+        style={{ paddingTop: "calc(var(--header-height) + var(--space-xl))" }}
+      >
         <Container size="md">
           <SectionHeading
             eyebrow="Help Centre"
             title="Frequently Asked Questions"
             description="Everything you need to know before, during, and after booking your tour with us. Can't find what you're looking for? Contact us directly."
             align="center"
+            inverse
             style={{ marginBottom: 0 }}
           />
         </Container>
